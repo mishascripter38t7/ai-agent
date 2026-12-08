@@ -445,3 +445,9 @@
 
 ## День 74 (Автономный отчет)
 Ошибка связи с мозгом: {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+
+--- 
+
+## День 75 (Автономный отчет)
+Ошибка связи с мозгом: {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
