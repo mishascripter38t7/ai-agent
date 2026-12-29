@@ -763,3 +763,9 @@
 
 ## День 127 (Автономный отчет)
 Ошибка связи с мозгом: {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+
+--- 
+
+## День 128 (Автономный отчет)
+Ошибка связи с мозгом: {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
